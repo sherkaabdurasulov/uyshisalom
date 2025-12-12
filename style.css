@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+}
+
+
+.nav {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li {
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 420px;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+.hero .text-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+.text-box h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.text-box p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin: 40px 0 20px;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+    padding: 0 40px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    width: 280px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.service-card img {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 20px;
+}
+
+.service-card p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #555;
+}
+
+.gallery {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+@media (max-width: 768px) {
+    .nav {
+        padding: 15px 20px;
+    }
+
+    .menu {
+        gap: 20px;
+    }
+
+    .hero {
+        height: 350px;
+    }
+
+    .text-box h1 {
+        font-size: 35px;
+    }
+}
+
+#rasm1:hover {
+    filter: blur(5px);
+}
+
+#rasm2:hover {
+    filter: brightness(0.5);
+}
+
+#rasm3:hover {
+    filter: contrast(0.3);
+
+}
+
+#rasm4:hover {
+    filter: grayscale(0.7);
+
+}
+
+#rasm5:hover {
+    filter: hue-rotate(270deg);
+
+    /* filter: hue-rotate(180deg);
+            filter: hue-rotate(90deg); */
+}
+
+#rasm6:hover {
+    filter: invert(100%);
+}
+
+
+#rasm7:hover {
+    opacity: 50%;
+}
